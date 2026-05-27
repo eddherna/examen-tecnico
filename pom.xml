@@ -8,11 +8,11 @@
         <version>2.3.4.RELEASE</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.getvaas</groupId>
-    <artifactId>enterview_excercises</artifactId>
+    <groupId>com.interview</groupId>
+    <artifactId>interview_excercises</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>Vaas Enterview excercises</name>
-    <description>Ejercicios Vaas</description>
+    <name> Interview excercises</name>
+    <description>Interview</description>
 
     <properties>
         <java.version>8</java.version>
@@ -22,7 +22,7 @@
         <endpoints.framework.version>2.2.1</endpoints.framework.version>
         <endpoints.management.version>1.0.12</endpoints.management.version>
         <activatedProperties>dev</activatedProperties>
-        <endpoints.project.id>vaas_enterview_excercises</endpoints.project.id>
+        <endpoints.project.id>interview_excercises</endpoints.project.id>
     </properties>
 
     <dependencies>
