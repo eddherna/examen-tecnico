@@ -1,6 +1,6 @@
-package com.getvaas.excercises.repository.login;
+package com.interview.excercise.repository.login;
 
-import com.getvaas.excercises.core.domain.Match;
+import com.interview.excercise.core.domain.Match;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface MatchRepository extends JpaRepository<Match, Integer> {

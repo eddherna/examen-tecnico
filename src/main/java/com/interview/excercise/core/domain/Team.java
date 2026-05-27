@@ -1,4 +1,4 @@
-package com.getvaas.excercises.core.domain;
+package com.interview.excercise.core.domain;
 
 import lombok.EqualsAndHashCode;
 

@@ -1,4 +1,4 @@
-package com.getvaas.excercises.config;
+package com.interview.excercise.config;
 
 import javax.servlet.Filter;
 

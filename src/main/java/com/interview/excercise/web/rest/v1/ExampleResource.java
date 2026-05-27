@@ -1,12 +1,11 @@
-package com.getvaas.excercises.web.rest.v1;
+package com.interview.excercise.web.rest.v1;
 
-import com.getvaas.excercises.core.domain.Fixture;
-import com.getvaas.excercises.core.domain.Match;
-import com.getvaas.excercises.core.domain.Player;
-import com.getvaas.excercises.core.domain.Team;
-import com.getvaas.excercises.core.football.MatchCoordinator;
-import com.getvaas.excercises.repository.login.MatchRepository;
-import com.getvaas.excercises.repository.login.TeamRepository;
+import com.interview.excercise.core.domain.Fixture;
+import com.interview.excercise.core.domain.Match;
+import com.interview.excercise.core.domain.Player;
+import com.interview.excercise.core.domain.Team;
+import com.interview.excercise.core.football.MatchCoordinator;
+import com.interview.excercise.repository.login.TeamRepository;
 import io.swagger.annotations.ApiOperation;
 import lombok.AllArgsConstructor;
 import org.springframework.http.ResponseEntity;

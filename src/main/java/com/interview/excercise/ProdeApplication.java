@@ -1,4 +1,4 @@
-package com.getvaas.excercises;
+package com.interview.excercise;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

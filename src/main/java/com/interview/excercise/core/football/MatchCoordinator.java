@@ -1,13 +1,13 @@
-package com.getvaas.excercises.core.football;
+package com.interview.excercise.core.football;
 
-import com.getvaas.excercises.core.domain.Fixture;
-import com.getvaas.excercises.core.domain.Match;
-import com.getvaas.excercises.core.domain.Player;
-import com.getvaas.excercises.core.domain.Team;
-import com.getvaas.excercises.repository.login.FixtureRepository;
-import com.getvaas.excercises.repository.login.MatchRepository;
-import com.getvaas.excercises.repository.login.PlayerRepository;
-import com.getvaas.excercises.repository.login.TeamRepository;
+import com.interview.excercise.core.domain.Fixture;
+import com.interview.excercise.core.domain.Match;
+import com.interview.excercise.core.domain.Player;
+import com.interview.excercise.core.domain.Team;
+import com.interview.excercise.repository.login.FixtureRepository;
+import com.interview.excercise.repository.login.MatchRepository;
+import com.interview.excercise.repository.login.PlayerRepository;
+import com.interview.excercise.repository.login.TeamRepository;
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
 
