@@ -54,8 +54,7 @@ public class ExampleResource {
         Match match = new Match();
         match.id = matchId;
 
-        Team team = new Team();
-        team.id = teamId;
+        Team team = teamRepository.getOne(Math.toIntExact(teamId));
 
         Player player = new Player();
         player.name = playerName;
