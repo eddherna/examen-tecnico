@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.getvaas</groupId>
-    <artifactId>vaas_enterview_excercises</artifactId>
+    <artifactId>enterview_excercises</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>Vaas Enterview excercises</name>
     <description>Ejercicios Vaas</description>
